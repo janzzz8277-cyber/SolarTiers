@@ -1,3 +1,3 @@
 {
-    "liveServer.settings.port": 5501
+  "liveServer.settings.ignoreFiles": ["tiers.db", "tiers.db-wal", "tiers.db-shm", "tiers.db-journal"]
 }
